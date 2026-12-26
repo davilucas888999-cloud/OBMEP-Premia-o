@@ -1,0 +1,6 @@
+{
+  "name": "OBMEP Abre Campo — Portal de Premiação",
+  "description": "Portal oficial de registro e consulta das edições de premiação da Olimpíada Brasileira de Matemática das Escolas Públicas (OBMEP) no Município de Abre Campo, Minas Gerais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
